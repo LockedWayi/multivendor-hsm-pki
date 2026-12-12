@@ -4,9 +4,9 @@ go 1.27.0
 
 require (
 	github.com/miekg/pkcs11 v1.1.2
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
